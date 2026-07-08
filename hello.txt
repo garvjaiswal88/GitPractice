@@ -3,3 +3,4 @@ Hello Git
 Learning Git with ChatGPT.
 
 This line was written on master.
+This line was written on feature-conflict.
