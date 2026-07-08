@@ -9,3 +9,9 @@ This repository contains my Git and GitHub practice while preparing for SDE inte
 - Merging
 - Merge Conflicts
 - GitHub Remotes
+
+# Getting Started
+
+## Clone the repository
+
+git clone ...
